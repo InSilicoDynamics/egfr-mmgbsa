@@ -76,3 +76,7 @@ python analysis/make_analysis.py   # regenerates results/*.csv and results/fig1-
 | `results/P02_rmsd_core_stats.csv` | window means, slopes, plateau flags, native contacts |
 | `results/P02_gb_runs_all.csv`, `P02_full_construct_sensitivity.csv` | per-run values; full-construct vs common-range |
 | `UPWORK.md` | write-up for the portfolio |
+
+---
+
+[inSilico Dynamics: molecular dynamics simulation service](https://insilico-dynamics.com/molecular-dynamics/)
