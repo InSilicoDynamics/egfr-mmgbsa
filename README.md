@@ -3,7 +3,8 @@
 **Question.** Does end-point free energy (MM-GBSA) rank the EGFR resistance pattern for osimertinib better
 than docking scores ([egfr-resistance-docking](https://github.com/Akkaya-Furkan/egfr-resistance-docking))?
 
-**Status.** Complete (October 2026). Trajectories (7.5 GB) stay on the compute host and are not in this repository;
+**Status.** Complete (October 2026). The raw trajectories (4.1 GiB production DCDs, with topologies and logs) are archived at
+[doi:10.5281/zenodo.25580390](https://doi.org/10.5281/zenodo.25580390) and are not in this repository;
 all derived data needed to regenerate every number and figure are.
 
 ## Result in brief
