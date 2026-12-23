@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it using these metadata."
+title: "EGFR resistance — does MM-GBSA rank better than docking?"
+authors:
+  - name: "InSilico Dynamics"
+version: 1.0.0
+date-released: 2026-12-23
+license: MIT
+# Data, figures, and text are licensed under CC BY 4.0 (see LICENSE-DATA).
+repository-code: https://github.com/InSilicoDynamics/egfr-mmgbsa

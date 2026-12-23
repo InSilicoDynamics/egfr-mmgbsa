@@ -80,3 +80,8 @@ python analysis/make_analysis.py   # regenerates results/*.csv and results/fig1-
 ---
 
 [inSilico Dynamics: molecular dynamics simulation service](https://insilico-dynamics.com/molecular-dynamics/)
+
+## License
+
+- Code in `scripts/` and `analysis/` is licensed under the [MIT License](LICENSE). Copyright (c) 2026 InSilico Dynamics.
+- Data, figures, and text in `data/`, `results/`, and the repository documentation are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-DATA). Attribute InSilico Dynamics.
